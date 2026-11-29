@@ -90,7 +90,10 @@ py data_grapher.py
 This program will collect the data from the `data.csv` file and output a scatterplot graph of Temperature vs Motor State.
 # How it works
 
- 
+## System Architecture
+![System Diagram](diagrams/Diagram_flowchart.drawio.png)
+
+Arduino acts as a firmware which flashes memory into the Arduino microcontroller. The Arduino program outputs temperature data from the temperature sensor and then those values get stored in a .csv file (`data.csv`). The `data_grapher.py` then takes the data from the `data.csv` file and outputs a scatterplot graph of the Temperature Vs Motor State (ON or OFF). The code related to Arduino is in the `sketch_nov24b.ino` file while the code related to the data grapher is in the `data_grapher.py` (both in the `src` directory).
 
 
 
