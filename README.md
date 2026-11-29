@@ -139,3 +139,7 @@ This program will collect the data from the `data.csv` file and output a scatter
 - [x] **Working MVP:** Built a temperature-controlled fan that automatically turns ON/OFF based on a predefined temperature threshold.
 - [x] **Data Logger:** Implemented Arduino Serial Monitor data logging in CSV format, recording temperature measurements and motor state (ON/OFF).
 - [x] **Data Visualizer & Plotter:** Developed a Python application using pandas and mathplotlib to read CSV data and visualize motor behavior against temperature.
+- [x] **Temperature dependent speed factor:** Developed a Arduino sketch for a temperature dependent speed factor. The fan changes its speed in relation to temperature. Developed data plotter for Temperature Vs Motor Speed in separate branch as well.
+
+# Demo Video:
+https://youtu.be/3wdvl6NWHYU
