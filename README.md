@@ -125,3 +125,6 @@ This program will collect the data from the `data.csv` file and output a scatter
 - [x] **Working MVP:** Built a temperature-controlled fan that automatically turns ON/OFF based on a predefined temperature threshold.
 - [x] **Data Logger:** Implemented Arduino Serial Monitor data logging in CSV format, recording temperature measurements and motor state (ON/OFF).
 - [x] **Data Visualizer & Plotter:** Developed a Python application using pandas and mathplotlib to read CSV data and visualize motor behavior against temperature.
+
+# Schedule Feature:
+For this project I decided to add the temperature based motor speed as my schedule feature. It is the first schedule feature listed on the Eisenhower Matrix. The `sketch_nov24.ino` is modified to contain the Arduino code for it. The `data.csv` is also modified to contain the data related to the motor speed. The `data_plotter.py` also plots 2 graphs with a new graph showing the Temperature Vs Motor Speed graph.
